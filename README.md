@@ -79,5 +79,4 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-*Created with ❤️ as my first Python project*</content>
-<parameter name="filePath">d:\AI first project.python\README.md
+*Created with ❤️ as my first Python project
